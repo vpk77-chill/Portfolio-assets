@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VAN PATRICK KING — PRODUCT DESIGN AGAINST VAGUE IDEAS</title>
+<meta name="description" content="Van Patrick King. Product design director portfolio. I turn ambiguous business, user, and technical conditions into clear systems, working interfaces, and measurable product decisions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   VPK / DOSSIER 2026 — GODARD / DVG EDITORIAL SYSTEM
+   ============================================================ */
+:root{
+  --paper:#FAF7F2;
+  --ink:#111110;
+  --red:#E1251B;
+  --blue:#1D39C4;
+  --grey:#8A8781;
+  --line:#111110;
+  --hairline:#D8D4CC;
+  --display:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
+  --cut:steps(2,end);
+  --gutter:clamp(1rem,4vw,3.5rem);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:1rem;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--red);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ---------- type utilities ---------- */
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.mono-md{font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* ---------- focus ---------- */
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.on-dark :focus-visible{outline-color:var(--red)}
+
+/* ---------- skip link ---------- */
+.skip-link{
+  position:absolute;left:-9999px;top:0;z-index:200;
+  background:var(--ink);color:#fff;padding:.6rem 1rem;
+  font-family:var(--mono);font-size:.75rem;text-transform:uppercase;text-decoration:none;
+}
+.skip-link:focus{left:0}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  display:flex;align-items:stretch;justify-content:space-between;
+  background:var(--paper);
+  border-bottom:2px solid var(--line);
+}
+.site-header .brand{
+  display:flex;align-items:center;gap:.75rem;
+  padding:.85rem var(--gutter);
+  font-family:var(--mono);font-size:.75rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+  border-right:1px solid var(--hairline);
+}
+.brand .reel{
+  width:.85rem;height:.85rem;background:var(--red);
+  display:inline-block;flex:none;
+}
+.site-nav{display:flex;align-items:stretch}
+.site-nav a{
+  display:flex;align-items:center;
+  padding:0 clamp(.7rem,2vw,1.4rem);
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;
+  text-transform:uppercase;text-decoration:none;
+  border-left:1px solid var(--hairline);
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--ink);color:var(--paper)}
+.site-nav .nav-contact{background:var(--blue);color:#fff;border-left:2px solid var(--line)}
+.site-nav .nav-contact:hover,.site-nav .nav-contact:focus-visible{background:var(--red);color:#fff}
+@media(max-width:720px){
+  .site-nav a{padding:0 .65rem;font-size:.62rem}
+  .site-nav .nav-method,.site-nav .nav-ask{display:none}
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  display:grid;
+  grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+  border-bottom:2px solid var(--line);
+  min-height:min(88vh,54rem);
+}
+.hero-copy{
+  padding:clamp(2rem,5vw,4.5rem) var(--gutter);
+  display:flex;flex-direction:column;justify-content:center;
+  border-right:2px solid var(--line);
+  position:relative;
+}
+.hero-kicker{
+  display:flex;gap:1.25rem;flex-wrap:wrap;
+  color:var(--grey);margin-bottom:clamp(1.5rem,3vw,2.5rem);
+}
+.hero-kicker .k-red{color:var(--red)}
+.hero h1{
+  font-family:var(--display);
+  font-weight:900;
+  font-size:clamp(2.6rem,7.2vw,6.2rem);
+  line-height:.92;
+  letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.hero h1 .l{display:block}
+.hero h1 .l-against{
+  color:#fff;background:var(--red);
+  display:inline-block;
+  padding:0 .12em;margin:.04em 0;
+}
+.hero-sub{
+  max-width:34rem;
+  margin-top:clamp(1.25rem,2.5vw,2rem);
+  font-size:clamp(1rem,1.4vw,1.2rem);
+  line-height:1.55;
+  border-left:4px solid var(--blue);
+  padding-left:1rem;
+}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:clamp(1.75rem,3vw,2.75rem)}
+.btn{
+  font-family:var(--mono);font-size:.8rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+  padding:1rem 1.6rem;border:2px solid var(--line);
+  display:inline-flex;align-items:center;gap:.7rem;
+  background:var(--paper);color:var(--ink);
+  transition:transform 90ms var(--cut),background 0ms;
+}
+.btn .tick{width:.55rem;height:.55rem;background:var(--red);flex:none}
+.btn-primary{background:var(--ink);color:var(--paper)}
+.btn-primary .tick{background:var(--red)}
+.btn:hover,.btn:focus-visible{transform:translate(3px,-3px);box-shadow:-3px 3px 0 var(--line)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--red);color:#fff}
+.btn-primary:hover .tick,.btn-primary:focus-visible .tick{background:#fff}
+.btn-secondary:hover,.btn-secondary:focus-visible{background:var(--blue);color:#fff}
+.btn-secondary:hover .tick,.btn-secondary:focus-visible .tick{background:#fff}
+
+/* --- hero index strip along bottom of copy --- */
+.hero-index{
+  margin-top:clamp(2rem,4vw,3.5rem);
+  padding-top:1rem;border-top:1px solid var(--hairline);
+  display:flex;gap:1.5rem;flex-wrap:wrap;color:var(--grey);
+}
+
+/* --- film strip / dossier preview --- */
+.hero-reel{
+  position:relative;
+  background:var(--ink);color:var(--paper);
+  display:flex;flex-direction:column;
+  overflow:hidden;
+}
+.reel-sprockets{
+  height:1.4rem;flex:none;
+  background:
+    repeating-linear-gradient(90deg,
+      transparent 0 .65rem,
+      var(--paper) .65rem 1.35rem,
+      transparent 1.35rem 2.2rem);
+  border-bottom:1px solid #3a3936;
+  opacity:.9;
+}
+.reel-sprockets.bottom{border-bottom:0;border-top:1px solid #3a3936}
+.reel-stage{flex:1;position:relative;min-height:24rem}
+.reel-frame{
+  position:absolute;inset:0;
+  padding:clamp(1.25rem,2.5vw,2.25rem);
+  display:none;
+  flex-direction:column;
+  background:var(--ink);
+}
+.reel-frame.is-active{display:flex;animation:hardcut 240ms var(--cut)}
+@keyframes hardcut{
+  0%{transform:translateX(1.5%) }
+  50%{transform:translateX(-.75%)}
+  100%{transform:translateX(0)}
+}
+.reel-frame .frame-head{
+  display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:1px solid #3a3936;padding-bottom:.75rem;margin-bottom:1rem;
+}
+.reel-frame .case-no{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--red)}
+.reel-frame .frame-tc{font-family:var(--mono);font-size:.68rem;color:#8a8781}
+.reel-frame h3{
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(1.4rem,2.4vw,2.1rem);line-height:1;letter-spacing:-.01em;
+  margin-bottom:1.25rem;
+}
+.reel-frame h3 em{font-style:normal;color:var(--blue);-webkit-text-stroke:0}
+.reel-rows{display:grid;gap:.55rem;font-size:.82rem}
+.reel-rows .row{display:grid;grid-template-columns:7.5rem 1fr;gap:.75rem;align-items:baseline}
+.reel-rows dt{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#8a8781}
+.reel-rows dd{line-height:1.4;color:#e8e5df}
+.reel-rows .row-proof dd{color:#fff;border-left:3px solid var(--red);padding-left:.6rem}
+.reel-foot{
+  margin-top:auto;padding-top:1.25rem;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.reel-progress{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:#8a8781}
+.reel-progress b{color:#fff;font-weight:600}
+.reel-controls{display:flex;gap:.4rem}
+.reel-btn{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;
+  background:transparent;color:var(--paper);
+  border:1px solid #55534e;padding:.4rem .7rem;cursor:pointer;
+}
+.reel-btn:hover,.reel-btn:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
+.reel-flash{
+  position:absolute;inset:0;background:var(--red);
+  opacity:0;pointer-events:none;
+}
+.reel-flash.is-cutting{animation:flash 240ms var(--cut)}
+@keyframes flash{0%{opacity:.9}50%{opacity:0}100%{opacity:0}}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{border-right:0;border-bottom:2px solid var(--line)}
+  .reel-stage{min-height:26rem}
+}
+
+/* ============================================================
+   MARQUEE DIVIDER
+   ============================================================ */
+.strip-divider{
+  border-bottom:2px solid var(--line);
+  background:var(--blue);color:#fff;
+  overflow:hidden;white-space:nowrap;
+  padding:.55rem 0;
+}
+.strip-divider .track{
+  display:inline-block;
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  animation:ticker 30s linear infinite;
+}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.strip-divider .sep{color:var(--red);background:#fff;padding:0 .3rem;margin:0 1.4rem}
+
+/* ============================================================
+   CONTRADICTIONS — INTERTITLES
+   ============================================================ */
+.contradictions{
+  background:var(--ink);color:var(--paper);
+  border-bottom:2px solid var(--line);
+  padding:clamp(3.5rem,8vw,7rem) var(--gutter);
+}
+.section-slate{
+  display:flex;gap:1.25rem;align-items:baseline;flex-wrap:wrap;
+  margin-bottom:clamp(2rem,4vw,3.5rem);
+}
+.section-slate .no{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;
+  background:var(--red);color:#fff;padding:.25rem .55rem;
+}
+.contradictions .no{background:var(--red)}
+.section-slate .label{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
+.contradictions h2{
+  font-family:var(--display);font-weight:900;text-transform:uppercase;
+  font-size:clamp(1.9rem,4.6vw,3.8rem);line-height:1;letter-spacing:-.015em;
+  max-width:22ch;
+  margin-bottom:clamp(2.5rem,5vw,4.5rem);
+}
+.contradictions h2 .u{box-shadow:inset 0 -0.14em 0 var(--red)}
+.intertitles{display:grid;gap:clamp(1.1rem,2.4vw,2rem);max-width:60rem}
+.intertitle{
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(1.5rem,4vw,3.2rem);line-height:1.02;letter-spacing:-.01em;
+  display:flex;gap:1.2rem;align-items:baseline;
+  opacity:0;transform:translateX(-2.5rem);
+}
+.intertitle .tc{
+  font-family:var(--mono);font-size:.68rem;font-weight:400;letter-spacing:.12em;
+  color:#8a8781;flex:none;min-width:5.2rem;
+}
+.intertitle.is-cut{
+  opacity:1;transform:none;
+  transition:opacity 1ms linear,transform 200ms var(--cut);
+}
+.intertitle:nth-child(odd).is-cut{animation:jolt 200ms var(--cut)}
+@keyframes jolt{0%{transform:translateX(1rem)}100%{transform:none}}
+.intertitle .hl-red{color:var(--red)}
+.intertitle .hl-blue{color:var(--blue);filter:brightness(1.5)}
+.intertitle .hl-frame{border:2px solid var(--paper);padding:0 .18em}
+.contradictions .outro{
+  margin-top:clamp(2.5rem,5vw,4rem);
+  max-width:38rem;color:#c9c5bd;
+  border-left:4px solid var(--blue);padding-left:1rem;
+  font-size:.95rem;
+}
+
+/* ============================================================
+   SELECTED WORK — DOSSIERS
+   ============================================================ */
+.work{padding:clamp(3rem,7vw,6rem) 0 0;border-bottom:2px solid var(--line)}
+.work-head{
+  padding:0 var(--gutter) clamp(1.5rem,3vw,2.5rem);
+  display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;
+}
+.work-head h2,.method h2,.ask h2{
+  font-family:var(--display);font-weight:900;text-transform:uppercase;
+  font-size:clamp(2rem,5vw,4rem);line-height:.95;letter-spacing:-.02em;
+}
+.work-head .count{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--grey);text-transform:uppercase}
+.lens-status{
+  padding:.6rem var(--gutter);
+  border-top:2px solid var(--line);border-bottom:2px solid var(--line);
+  background:#fff;
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  display:flex;gap:1rem;flex-wrap:wrap;
+}
+.lens-status .val{color:var(--red);font-weight:600}
+
+.dossiers{display:grid}
+.dossier{
+  border-bottom:2px solid var(--line);
+  background:var(--paper);
+  position:relative;
+}
+.dossier.is-dimmed{opacity:.28}
+.dossier.is-dimmed .splice{display:none}
+.dossier-inner{
+  display:grid;
+  grid-template-columns:clamp(6rem,12vw,11rem) minmax(0,1fr) clamp(9rem,16vw,14rem);
+  min-height:14rem;
+  transition:transform 120ms var(--cut);
+}
+.dossier:hover .dossier-inner,
+.dossier:focus-within .dossier-inner{transform:translateX(.6rem)}
+.dossier-no{
+  border-right:2px solid var(--line);
+  padding:1.25rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+  background:#fff;
+}
+.dossier-no .num{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(2.2rem,5vw,4rem);line-height:.9;letter-spacing:-.03em;
+}
+.dossier-no .mono{color:var(--grey)}
+.dossier:nth-child(4n+1) .dossier-no{box-shadow:inset 0 .5rem 0 var(--red)}
+.dossier:nth-child(4n+2) .dossier-no{box-shadow:inset 0 .5rem 0 var(--blue)}
+.dossier:nth-child(4n+3) .dossier-no{box-shadow:inset 0 .5rem 0 var(--ink)}
+.dossier:nth-child(4n+4) .dossier-no{box-shadow:inset 0 .5rem 0 var(--red)}
+.dossier-body{padding:1.25rem clamp(1.25rem,2.5vw,2rem)}
+.dossier-body h3{
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(1.3rem,2.6vw,2rem);line-height:1;letter-spacing:-.01em;
+  margin-bottom:1rem;
+}
+.dossier-meta{display:grid;gap:.45rem;max-width:46rem}
+.dossier-meta .row{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;align-items:baseline;font-size:.85rem}
+.dossier-meta dt{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
+.dossier-meta dd{line-height:1.4}
+.dossier-meta .row-tension dd{color:var(--red);font-weight:600}
+.dossier-meta .row-proof dd{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.dossier-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1rem}
+.dossier-tags span{
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;
+  border:1px solid var(--hairline);padding:.2rem .5rem;color:var(--grey);
+}
+.dossier-cta{
+  border-left:2px solid var(--line);
+  display:flex;flex-direction:column;
+}
+.open-case{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;background:#fff;
+}
+.open-case .arrow{transition:transform 90ms var(--cut)}
+.open-case:hover,.open-case:focus-visible{background:var(--ink);color:var(--paper)}
+.open-case:hover .arrow,.open-case:focus-visible .arrow{transform:translateX(.35rem)}
+/* splice reveal */
+.splice{
+  display:grid;grid-template-rows:0fr;
+  transition:grid-template-rows 140ms var(--cut);
+  background:var(--ink);color:var(--paper);
+  border-top:0 solid var(--line);
+}
+.dossier:hover .splice,
+.dossier:focus-within .splice{grid-template-rows:1fr;border-top-width:2px}
+.splice-inner{overflow:hidden}
+.splice-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);
+  gap:0;
+}
+.splice-art{
+  min-height:9rem;
+  border-right:1px solid #3a3936;
+  background:
+    linear-gradient(to top right,transparent calc(50% - 1px),#3a3936 calc(50% - 1px),#3a3936 calc(50% + 1px),transparent calc(50% + 1px)),
+    linear-gradient(to bottom right,transparent calc(50% - 1px),#3a3936 calc(50% - 1px),#3a3936 calc(50% + 1px),transparent calc(50% + 1px));
+  display:flex;align-items:flex-end;padding:.9rem;
+  position:relative;
+}
+.splice-art .mono{color:#8a8781}
+.splice-art::before{
+  content:"";position:absolute;top:.9rem;left:.9rem;
+  width:.7rem;height:.7rem;background:var(--red);
+}
+.splice-copy{padding:1.1rem clamp(1.1rem,2vw,1.8rem);display:flex;flex-direction:column;gap:.6rem;justify-content:center}
+.splice-copy .thesis-label{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.splice-copy p{font-size:.95rem;line-height:1.5;max-width:52ch;color:#e8e5df}
+
+@media(max-width:820px){
+  .dossier-inner{grid-template-columns:1fr}
+  .dossier-no{
+    border-right:0;border-bottom:1px solid var(--hairline);
+    flex-direction:row;align-items:center;gap:1rem;
+  }
+  .dossier-cta{border-left:0;border-top:1px solid var(--hairline)}
+  .open-case{padding:1rem}
+  .dossier-meta .row{grid-template-columns:7rem 1fr}
+  .splice-grid{grid-template-columns:1fr}
+  .splice-art{border-right:0;border-bottom:1px solid #3a3936}
+  .dossier:hover .dossier-inner,.dossier:focus-within .dossier-inner{transform:none}
+}
+
+/* ============================================================
+   METHOD — EDITING TIMELINE
+   ============================================================ */
+.method{padding:clamp(3rem,7vw,6rem) 0;border-bottom:2px solid var(--line);background:#fff}
+.method-head{padding:0 var(--gutter) clamp(1.5rem,3vw,2.5rem);max-width:70rem}
+.method-head p{max-width:40rem;margin-top:1rem;color:#3c3a36}
+.timeline{
+  border-top:2px solid var(--line);border-bottom:2px solid var(--line);
+  overflow-x:auto;
+  scrollbar-width:thin;
+  background:var(--paper);
+}
+.timeline-track{display:flex;min-width:max-content}
+.tl-step{
+  appearance:none;border:0;cursor:pointer;
+  background:var(--paper);color:var(--ink);
+  border-right:1px solid var(--line);
+  padding:1.1rem 1.25rem .9rem;
+  min-width:9.5rem;text-align:left;
+  display:flex;flex-direction:column;gap:.55rem;
+  font-family:var(--body);
+  position:relative;
+}
+.tl-step .tc{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--grey)}
+.tl-step .name{
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:1rem;letter-spacing:0;
+}
+.tl-step .bar{height:.45rem;background:var(--hairline)}
+.tl-step:hover{background:#f1ede5}
+.tl-step[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.tl-step[aria-selected="true"] .tc{color:#8a8781}
+.tl-step[aria-selected="true"] .bar{background:var(--red)}
+.tl-step[aria-selected="true"]::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:.35rem;background:var(--red);
+}
+.tl-panel{
+  padding:clamp(1.5rem,3vw,2.5rem) var(--gutter);
+  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  gap:clamp(1.5rem,4vw,3.5rem);
+  animation:panelcut 160ms var(--cut);
+}
+.tl-panel.recut{animation:panelcut 160ms var(--cut)}
+@keyframes panelcut{0%{transform:translateX(.8rem);opacity:.4}100%{transform:none;opacity:1}}
+.tl-panel .step-id{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:.6rem}
+.tl-panel h3{
+  font-family:var(--display);font-weight:900;text-transform:uppercase;
+  font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.015em;line-height:1;
+  margin-bottom:1rem;
+}
+.tl-panel .desc{max-width:46ch;font-size:1rem;line-height:1.6}
+.tl-artifact{
+  border:2px solid var(--line);
+  min-height:11rem;
+  display:flex;flex-direction:column;
+  background:
+    repeating-linear-gradient(45deg,transparent 0 12px,rgba(17,17,16,.05) 12px 13px);
+}
+.tl-artifact .art-head{
+  border-bottom:2px solid var(--line);
+  padding:.5rem .8rem;
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;
+  display:flex;justify-content:space-between;background:#fff;
+}
+.tl-artifact .art-head .dot{color:var(--blue)}
+.tl-artifact .art-body{
+  flex:1;display:flex;align-items:center;justify-content:center;
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);
+  padding:1rem;text-align:center;
+}
+@media(max-width:820px){.tl-panel{grid-template-columns:1fr}}
+
+/* ============================================================
+   ASK THE WORK
+   ============================================================ */
+.ask{
+  padding:clamp(3rem,7vw,6rem) var(--gutter);
+  border-bottom:2px solid var(--line);
+}
+.ask-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem)}
+.ask h2 .q{color:var(--red)}
+.ask .ask-sub{margin-top:1rem;max-width:32rem;color:#3c3a36}
+.ask .ask-note{margin-top:2rem;color:var(--grey)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;align-content:flex-start}
+.chip{
+  appearance:none;cursor:pointer;
+  font-family:var(--mono);font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  border:2px solid var(--line);background:var(--paper);color:var(--ink);
+  padding:.75rem 1.1rem;
+  display:inline-flex;align-items:center;gap:.55rem;
+  transition:transform 90ms var(--cut);
+}
+.chip .sq{width:.5rem;height:.5rem;border:1px solid var(--ink);flex:none}
+.chip:hover{transform:translate(2px,-2px);box-shadow:-2px 2px 0 var(--line)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip[aria-pressed="true"] .sq{background:var(--red);border-color:var(--red)}
+.chip-reset{border-style:dashed;color:var(--grey)}
+.ask-readout{
+  margin-top:2.25rem;border:2px solid var(--line);background:#fff;
+}
+.ask-readout .ro-head{
+  border-bottom:2px solid var(--line);padding:.55rem .9rem;
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;
+  display:flex;justify-content:space-between;
+}
+.ask-readout .ro-head .live{color:var(--red)}
+.ask-readout .ro-body{
+  padding:.9rem;font-family:var(--mono);font-size:.75rem;line-height:1.7;letter-spacing:.03em;
+  min-height:5.2rem;
+}
+.ask-readout .ro-body b{color:var(--blue);font-weight:600}
+@media(max-width:820px){.ask-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:var(--ink);color:var(--paper)}
+.footer-fin{
+  padding:clamp(3rem,7vw,5.5rem) var(--gutter) clamp(2rem,4vw,3rem);
+  border-bottom:1px solid #3a3936;
+}
+.footer-fin .fin-mark{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--red);margin-bottom:1.5rem;display:flex;align-items:center;gap:.8rem;
+}
+.footer-fin .fin-mark::after{content:"";flex:1;height:1px;background:#3a3936}
+.site-footer h2{
+  font-family:var(--display);font-weight:900;text-transform:uppercase;
+  font-size:clamp(2.4rem,8vw,6.5rem);line-height:.9;letter-spacing:-.025em;
+}
+.footer-role{
+  margin-top:1.25rem;
+  font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;
+  color:#8a8781;
+}
+.footer-role .sep{color:var(--red);margin:0 .5rem}
+.footer-meta{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  padding:1.1rem var(--gutter);
+}
+.footer-links{display:flex;gap:0;flex-wrap:wrap}
+.footer-links a{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;padding:.6rem 1rem;border:1px solid #3a3936;margin:-1px 0 0 -1px;
+}
+.footer-links a:hover,.footer-links a:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
+.footer-loc{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#8a8781}
+@media(max-width:720px){.footer-meta{grid-template-columns:1fr}}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .intertitle{opacity:1;transform:none}
+  .strip-divider .track{animation:none!important}
+  .dossier .splice{grid-template-rows:1fr;border-top-width:2px}
+}
+body.reduced-motion .intertitle{opacity:1;transform:none;transition:none}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#work">Skip to selected work</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <a class="brand" href="#top"><span class="reel" aria-hidden="true"></span>VPK / DOSSIER 2026</a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a class="nav-method" href="#method">Method</a>
+    <a class="nav-ask" href="#ask">Ask</a>
+    <a class="nav-contact" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="Introduction">
+  <div class="hero-copy">
+    <p class="hero-kicker mono">
+      <span>Van Patrick King</span>
+      <span class="k-red">Product Design Director</span>
+      <span>Brooklyn, NY</span>
+    </p>
+    <h1>
+      <span class="l">Product Design</span>
+      <span class="l"><span class="l-against">Against</span></span>
+      <span class="l">Vague Ideas</span>
+    </h1>
+    <p class="hero-sub">I turn ambiguous business, user, and technical conditions into clear systems, working interfaces, and measurable product decisions.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#work"><span class="tick" aria-hidden="true"></span>View the Work</a>
+      <a class="btn btn-secondary" href="#method"><span class="tick" aria-hidden="true"></span>Read the Method</a>
+    </div>
+    <p class="hero-index mono">
+      <span>Part 1 — The Work</span>
+      <span>Part 2 — The Method</span>
+      <span>Part 3 — The Argument</span>
+    </p>
+  </div>
+
+  <div class="hero-reel on-dark" id="hero-reel" aria-label="Case study preview reel">
+    <div class="reel-sprockets" aria-hidden="true"></div>
+    <div class="reel-stage" aria-live="polite">
+      <div class="reel-flash" id="reel-flash" aria-hidden="true"></div>
+
+      <article class="reel-frame is-active">
+        <div class="frame-head"><span class="case-no">Case 01 / Verizon</span><span class="frame-tc">TC 00:00:01</span></div>
+        <h3>Enterprise <em>Order Clarity</em></h3>
+        <dl class="reel-rows">
+          <div class="row"><dt>Project</dt><dd>Verizon enterprise ordering experience</dd></div>
+          <div class="row"><dt>Role</dt><dd>Senior Product Designer</dd></div>
+          <div class="row"><dt>Tension</dt><dd>Legacy telecom complexity vs. consumer-grade expectations</dd></div>
+          <div class="row"><dt>Intervention</dt><dd>Task-first IA and a unified status language</dd></div>
+          <div class="row row-proof"><dt>Proof</dt><dd>Shipped flows, reduced support escalations</dd></div>
+        </dl>
+        <div class="reel-foot"><span class="reel-progress"><b>01</b> / 04</span></div>
+      </article>
+
+      <article class="reel-frame">
+        <div class="frame-head"><span class="case-no">Case 02 / Pearson</span><span class="frame-tc">TC 00:00:02</span></div>
+        <h3>White-Label <em>at Scale</em></h3>
+        <dl class="reel-rows">
+          <div class="row"><dt>Project</dt><dd>Pearson adult learning platform</dd></div>
+          <div class="row"><dt>Role</dt><dd>Product Design Lead</dd></div>
+          <div class="row"><dt>Tension</dt><dd>White-label scale vs. brand control</dd></div>
+          <div class="row"><dt>Intervention</dt><dd>Tokenized design system</dd></div>
+          <div class="row row-proof"><dt>Proof</dt><dd>MVP flow, reskin logic, dev handoff</dd></div>
+        </dl>
+        <div class="reel-foot"><span class="reel-progress"><b>02</b> / 04</span></div>
+      </article>
+
+      <article class="reel-frame">
+        <div class="frame-head"><span class="case-no">Case 03 / CMO Companion</span><span class="frame-tc">TC 00:00:03</span></div>
+        <h3>AI as a <em>Working Tool</em></h3>
+        <dl class="reel-rows">
+          <div class="row"><dt>Project</dt><dd>CMO Companion — AI marketing strategist</dd></div>
+          <div class="row"><dt>Role</dt><dd>Founding Product Designer</dd></div>
+          <div class="row"><dt>Tension</dt><dd>AI novelty vs. executive trust</dd></div>
+          <div class="row"><dt>Intervention</dt><dd>Evidence-first conversational UX patterns</dd></div>
+          <div class="row row-proof"><dt>Proof</dt><dd>Working prototype, interaction system, pilot adoption</dd></div>
+        </dl>
+        <div class="reel-foot"><span class="reel-progress"><b>03</b> / 04</span></div>
+      </article>
+
+      <article class="reel-frame">
+        <div class="frame-head"><span class="case-no">Case 04 / Somatus</span><span class="frame-tc">TC 00:00:04</span></div>
+        <h3>Care Without <em>Friction</em></h3>
+        <dl class="reel-rows">
+          <div class="row"><dt>Project</dt><dd>Somatus kidney-care patient platform</dd></div>
+          <div class="row"><dt>Role</dt><dd>Lead Product Designer</dd></div>
+          <div class="row"><dt>Tension</dt><dd>Clinical rigor vs. patient comprehension</dd></div>
+          <div class="row"><dt>Intervention</dt><dd>Plain-language care UI and accessible component library</dd></div>
+          <div class="row row-proof"><dt>Proof</dt><dd>Engagement lift, WCAG-audited system</dd></div>
+        </dl>
+        <div class="reel-foot"><span class="reel-progress"><b>04</b> / 04</span></div>
+      </article>
+    </div>
+    <div class="reel-foot" style="padding:.8rem 1.25rem;border-top:1px solid #3a3936">
+      <span class="reel-progress mono">Dossier Preview — Hard Cuts</span>
+      <div class="reel-controls">
+        <button class="reel-btn" id="reel-prev" type="button" aria-label="Previous case preview">◀ Prev</button>
+        <button class="reel-btn" id="reel-pause" type="button" aria-pressed="false">Pause</button>
+        <button class="reel-btn" id="reel-next" type="button" aria-label="Next case preview">Next ▶</button>
+      </div>
+    </div>
+    <div class="reel-sprockets bottom" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ================= DIVIDER ================= -->
+<div class="strip-divider" aria-hidden="true">
+  <div class="track" id="ticker">
+    Systems over slogans<span class="sep">■</span>Evidence over vibes<span class="sep">■</span>Interfaces are arguments<span class="sep">■</span>Ship the thesis<span class="sep">■</span>Clarity is a deliverable<span class="sep">■</span>Systems over slogans<span class="sep">■</span>Evidence over vibes<span class="sep">■</span>Interfaces are arguments<span class="sep">■</span>Ship the thesis<span class="sep">■</span>Clarity is a deliverable<span class="sep">■</span>
+  </div>
+</div>
+
+<!-- ================= CONTRADICTIONS ================= -->
+<section class="contradictions on-dark" id="contradictions" aria-label="Working philosophy">
+  <div class="section-slate">
+    <span class="no">Part 02</span>
+    <span class="label">Manifesto / Working Conditions</span>
+  </div>
+  <h2>I work where <span class="u">contradictions</span> show up.</h2>
+  <div class="intertitles" id="intertitles">
+    <p class="intertitle"><span class="tc">CUT 01</span><span>Business wants <span class="hl-red">speed.</span></span></p>
+    <p class="intertitle"><span class="tc">CUT 02</span><span>Users need <span class="hl-blue">clarity.</span></span></p>
+    <p class="intertitle"><span class="tc">CUT 03</span><span>Systems create <span class="hl-frame">friction.</span></span></p>
+    <p class="intertitle"><span class="tc">CUT 04</span><span>Teams need <span class="hl-blue">language.</span></span></p>
+    <p class="intertitle"><span class="tc">CUT 05</span><span>Interfaces become <span class="hl-red">politics.</span></span></p>
+  </div>
+  <p class="outro">Design is where these forces collide. My job is not to decorate the collision — it is to resolve it into systems the business can measure, engineers can build, and users can actually use.</p>
+</section>
+
+<!-- ================= SELECTED WORK ================= -->
+<section class="work" id="work" aria-label="Selected work">
+  <div class="work-head">
+    <div>
+      <div class="section-slate">
+        <span class="no">Part 01</span>
+        <span class="label">Selected Work / Open Dossiers</span>
+      </div>
+      <h2>The Evidence.</h2>
+    </div>
+    <span class="count" id="case-count">04 cases on file</span>
+  </div>
+
+  <div class="lens-status" role="status">
+    <span>Lens:&nbsp;<span class="val" id="lens-value">All Work</span></span>
+    <span id="lens-count">04 / 04 surfaced</span>
+  </div>
+
+  <div class="dossiers" id="dossiers">
+
+    <article class="dossier" data-tags="business-impact systems motion" id="case-01">
+      <div class="dossier-inner">
+        <div class="dossier-no">
+          <span class="num" aria-hidden="true">01</span>
+          <span class="mono">Case 01 / File VZ-2201</span>
+        </div>
+        <div class="dossier-body">
+          <h3>Verizon — Enterprise Ordering</h3>
+          <dl class="dossier-meta">
+            <div class="row"><dt>Client</dt><dd>Verizon Business</dd></div>
+            <div class="row"><dt>Role</dt><dd>Senior Product Designer</dd></div>
+            <div class="row row-tension"><dt>Tension</dt><dd>Legacy telecom complexity vs. consumer-grade expectations</dd></div>
+            <div class="row"><dt>Intervention</dt><dd>Task-first information architecture, unified order-status language, motion cues that expose system state</dd></div>
+            <div class="row"><dt>System</dt><dd>Cross-portal component patterns and status taxonomy</dd></div>
+            <div class="row row-proof"><dt>Proof</dt><dd>Shipped flows / fewer escalations / adopted status model</dd></div>
+          </dl>
+          <div class="dossier-tags" aria-label="Lenses">
+            <span>Business Impact</span><span>Systems</span><span>Motion</span>
+          </div>
+        </div>
+        <div class="dossier-cta">
+          <a class="open-case" href="#case-01" aria-label="Open case 01, Verizon enterprise ordering">Open Case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="splice">
+        <div class="splice-inner">
+          <div class="splice-grid">
+            <div class="splice-art"><span class="mono">Artifact — Order Status Prototype</span></div>
+            <div class="splice-copy">
+              <span class="thesis-label">Strategic Thesis</span>
+              <p>An enterprise order is a promise; the interface either keeps it legible or breaks it. We made system state the product.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="dossier" data-tags="white-label systems leadership business-impact" id="case-02">
+      <div class="dossier-inner">
+        <div class="dossier-no">
+          <span class="num" aria-hidden="true">02</span>
+          <span class="mono">Case 02 / File PE-1877</span>
+        </div>
+        <div class="dossier-body">
+          <h3>Pearson — Adult Learning</h3>
+          <dl class="dossier-meta">
+            <div class="row"><dt>Client</dt><dd>Pearson Adult Learning</dd></div>
+            <div class="row"><dt>Role</dt><dd>Product Design Lead</dd></div>
+            <div class="row row-tension"><dt>Tension</dt><dd>White-label scale vs. brand control</dd></div>
+            <div class="row"><dt>Intervention</dt><dd>Tokenized design system that lets partner brands reskin without forking the product</dd></div>
+            <div class="row"><dt>System</dt><dd>Design tokens, theming pipeline, governance rules</dd></div>
+            <div class="row row-proof"><dt>Proof</dt><dd>MVP flow / reskin logic / dev handoff</dd></div>
+          </dl>
+          <div class="dossier-tags" aria-label="Lenses">
+            <span>White-label UX</span><span>Systems</span><span>Leadership</span><span>Business Impact</span>
+          </div>
+        </div>
+        <div class="dossier-cta">
+          <a class="open-case" href="#case-02" aria-label="Open case 02, Pearson adult learning">Open Case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="splice">
+        <div class="splice-inner">
+          <div class="splice-grid">
+            <div class="splice-art"><span class="mono">Artifact — Token Architecture Map</span></div>
+            <div class="splice-copy">
+              <span class="thesis-label">Strategic Thesis</span>
+              <p>One product, many brands: control lives in the tokens, not the templates. Scale becomes a theming decision, not a rebuild.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="dossier" data-tags="ai-strategy leadership business-impact motion" id="case-03">
+      <div class="dossier-inner">
+        <div class="dossier-no">
+          <span class="num" aria-hidden="true">03</span>
+          <span class="mono">Case 03 / File CC-0926</span>
+        </div>
+        <div class="dossier-body">
+          <h3>CMO Companion — AI Strategist</h3>
+          <dl class="dossier-meta">
+            <div class="row"><dt>Client</dt><dd>CMO Companion (0→1 venture)</dd></div>
+            <div class="row"><dt>Role</dt><dd>Founding Product Designer</dd></div>
+            <div class="row row-tension"><dt>Tension</dt><dd>AI novelty vs. executive trust</dd></div>
+            <div class="row"><dt>Intervention</dt><dd>Evidence-first conversational UX: every recommendation carries its sources, confidence, and next action</dd></div>
+            <div class="row"><dt>System</dt><dd>AI interaction patterns, state grammar for generation and review</dd></div>
+            <div class="row row-proof"><dt>Proof</dt><dd>Working prototype / pilot adoption / pattern library</dd></div>
+          </dl>
+          <div class="dossier-tags" aria-label="Lenses">
+            <span>AI Product Strategy</span><span>Leadership</span><span>Business Impact</span><span>Motion</span>
+          </div>
+        </div>
+        <div class="dossier-cta">
+          <a class="open-case" href="#case-03" aria-label="Open case 03, CMO Companion AI strategist">Open Case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="splice">
+        <div class="splice-inner">
+          <div class="splice-grid">
+            <div class="splice-art"><span class="mono">Artifact — Conversational Evidence Panel</span></div>
+            <div class="splice-copy">
+              <span class="thesis-label">Strategic Thesis</span>
+              <p>Executives don't buy magic; they buy accountability. The interface makes the AI show its work before it earns a decision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="dossier" data-tags="systems visual-craft leadership" id="case-04">
+      <div class="dossier-inner">
+        <div class="dossier-no">
+          <span class="num" aria-hidden="true">04</span>
+          <span class="mono">Case 04 / File SO-3140</span>
+        </div>
+        <div class="dossier-body">
+          <h3>Somatus — Kidney Care Platform</h3>
+          <dl class="dossier-meta">
+            <div class="row"><dt>Client</dt><dd>Somatus</dd></div>
+            <div class="row"><dt>Role</dt><dd>Lead Product Designer</dd></div>
+            <div class="row row-tension"><dt>Tension</dt><dd>Clinical rigor vs. patient comprehension</dd></div>
+            <div class="row"><dt>Intervention</dt><dd>Plain-language care interface with an accessibility-first component library</dd></div>
+            <div class="row"><dt>System</dt><dd>WCAG-audited components, content style rules, care-plan IA</dd></div>
+            <div class="row row-proof"><dt>Proof</dt><dd>Engagement lift / audited system / clinician sign-off</dd></div>
+          </dl>
+          <div class="dossier-tags" aria-label="Lenses">
+            <span>Systems</span><span>Visual Craft</span><span>Leadership</span>
+          </div>
+        </div>
+        <div class="dossier-cta">
+          <a class="open-case" href="#case-04" aria-label="Open case 04, Somatus kidney care platform">Open Case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="splice">
+        <div class="splice-inner">
+          <div class="splice-grid">
+            <div class="splice-art"><span class="mono">Artifact — Accessible Care-Plan UI</span></div>
+            <div class="splice-copy">
+              <span class="thesis-label">Strategic Thesis</span>
+              <p>In healthcare, comprehension is a clinical outcome. We treated readability and access as system requirements, not polish.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================= METHOD ================= -->
+<section class="method" id="method" aria-label="Method">
+  <div class="method-head">
+    <div class="section-slate">
+      <span class="no">Part 02</span>
+      <span class="label">The Method / Editing Timeline</span>
+    </div>
+    <h2>Cut by Cut.</h2>
+    <p>Every engagement runs on the same editorial discipline as a film cut: gather the footage, structure it, test it against an audience, and ship a print you can measure. Scrub the timeline.</p>
+  </div>
+
+  <div class="timeline" tabindex="0" aria-label="Process timeline, horizontally scrollable">
+    <div class="timeline-track" role="tablist" aria-label="Design process steps" id="tl-track">
+      <button class="tl-step" role="tab" aria-selected="true" id="tab-0" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:01</span><span class="name">Research</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-1" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:02</span><span class="name">IA</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-2" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:03</span><span class="name">Prototype</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-3" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:04</span><span class="name">Critique</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-4" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:05</span><span class="name">System</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-5" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:06</span><span class="name">Motion</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-6" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:07</span><span class="name">Handoff</span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <button class="tl-step" role="tab" aria-selected="false" id="tab-7" aria-controls="tl-panel" type="button">
+        <span class="tc">TC 00:08</span><span class="name">Measurement</span><span class="bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="tl-panel" id="tl-panel" role="tabpanel" aria-labelledby="tab-0">
+    <div>
+      <p class="step-id" id="tlp-id">Step 01 / 08 — TC 00:01</p>
+      <h3 id="tlp-name">Research</h3>
+      <p class="desc" id="tlp-desc">Interviews, analytics, support logs, and stakeholder interrogation. The goal is not empathy theater — it is locating the real contradiction the product has to resolve.</p>
+    </div>
+    <div class="tl-artifact" aria-hidden="true">
+      <div class="art-head"><span>Artifact</span><span class="dot" id="tlp-art-id">RSCH-01</span></div>
+      <div class="art-body" id="tlp-art">Placeholder — Synthesis Wall / Contradiction Map</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ASK THE WORK ================= -->
+<section class="ask" id="ask" aria-label="Ask the work">
+  <div class="ask-grid">
+    <div>
+      <div class="section-slate">
+        <span class="no">Part 03</span>
+        <span class="label">AI-Native Navigation</span>
+      </div>
+      <h2>Ask the Work<span class="q">.</span></h2>
+      <p class="ask-sub">Choose how you want to interrogate the portfolio. Each lens re-edits the dossiers above — same evidence, different argument.</p>
+      <p class="ask-note mono">Front-end lens state / no tracking / no backend</p>
+    </div>
+    <div>
+      <div class="chips" role="group" aria-label="Portfolio lenses" id="chips">
+        <button class="chip" type="button" aria-pressed="false" data-lens="leadership"><span class="sq" aria-hidden="true"></span>Leadership</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="systems"><span class="sq" aria-hidden="true"></span>Systems</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="motion"><span class="sq" aria-hidden="true"></span>Motion</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="business-impact"><span class="sq" aria-hidden="true"></span>Business Impact</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="white-label"><span class="sq" aria-hidden="true"></span>White-label UX</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="ai-strategy"><span class="sq" aria-hidden="true"></span>AI Product Strategy</button>
+        <button class="chip" type="button" aria-pressed="false" data-lens="visual-craft"><span class="sq" aria-hidden="true"></span>Visual Craft</button>
+        <button class="chip chip-reset" type="button" data-lens="" id="chip-reset"><span class="sq" aria-hidden="true"></span>Reset Lens</button>
+      </div>
+      <div class="ask-readout" aria-live="polite">
+        <div class="ro-head"><span>Query Readout</span><span class="live">● Live</span></div>
+        <div class="ro-body" id="readout">&gt; LENS: <b>ALL WORK</b><br>&gt; 04 CASES SURFACED — ORIGINAL EDIT<br>&gt; SELECT A LENS TO RE-EDIT THE DOSSIERS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer on-dark" id="contact">
+  <div class="footer-fin">
+    <p class="fin-mark">Fin / But the Work Continues</p>
+    <h2>Van Patrick King</h2>
+    <p class="footer-role">Product Design<span class="sep">/</span>Systems<span class="sep">/</span>Strategy<span class="sep">/</span>Motion</p>
+  </div>
+  <div class="footer-meta">
+    <nav class="footer-links" aria-label="Contact">
+      <a href="mailto:vanpatrick.k@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+      <a href="#" aria-label="Resume (placeholder link)">Resume</a>
+    </nav>
+    <p class="footer-loc">Brooklyn, NY — EST / © 2026</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion) document.body.classList.add("reduced-motion");
+
+  /* ---------- HERO REEL: hard-cut rotation ---------- */
+  var frames = Array.prototype.slice.call(document.querySelectorAll(".reel-frame"));
+  var flash = document.getElementById("reel-flash");
+  var current = 0, timer = null, paused = false;
+  var pauseBtn = document.getElementById("reel-pause");
+
+  function showFrame(i){
+    frames[current].classList.remove("is-active");
+    current = (i + frames.length) % frames.length;
+    frames[current].classList.add("is-active");
+    if (!reduceMotion){
+      flash.classList.remove("is-cutting");
+      void flash.offsetWidth; /* restart animation */
+      flash.classList.add("is-cutting");
+    }
+  }
+  function startTimer(){
+    if (reduceMotion || paused) return;
+    stopTimer();
+    timer = setInterval(function(){ showFrame(current + 1); }, 2600);
+  }
+  function stopTimer(){ if (timer){ clearInterval(timer); timer = null; } }
+
+  document.getElementById("reel-next").addEventListener("click", function(){ showFrame(current + 1); startTimer(); });
+  document.getElementById("reel-prev").addEventListener("click", function(){ showFrame(current - 1); startTimer(); });
+  pauseBtn.addEventListener("click", function(){
+    paused = !paused;
+    pauseBtn.setAttribute("aria-pressed", String(paused));
+    pauseBtn.textContent = paused ? "Play" : "Pause";
+    if (paused) stopTimer(); else startTimer();
+  });
+  var reel = document.getElementById("hero-reel");
+  reel.addEventListener("mouseenter", stopTimer);
+  reel.addEventListener("mouseleave", startTimer);
+  reel.addEventListener("focusin", stopTimer);
+  reel.addEventListener("focusout", startTimer);
+  startTimer();
+
+  /* ---------- CONTRADICTIONS: hard-cut intertitles on scroll ---------- */
+  var titles = Array.prototype.slice.call(document.querySelectorAll(".intertitle"));
+  if (!reduceMotion && "IntersectionObserver" in window){
+    var revealed = 0;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var idx = titles.indexOf(el);
+        /* stagger so lines land like sequential cuts */
+        setTimeout(function(){ el.classList.add("is-cut"); }, Math.max(0, idx - revealed) * 140);
+        revealed++;
+        io.unobserve(el);
+      });
+    }, { threshold: 0.4 });
+    titles.forEach(function(t){ io.observe(t); });
+  } else {
+    titles.forEach(function(t){ t.classList.add("is-cut"); });
+  }
+
+  /* ---------- METHOD: editing-timeline tabs ---------- */
+  var steps = [
+    { name:"Research",    desc:"Interviews, analytics, support logs, and stakeholder interrogation. The goal is not empathy theater — it is locating the real contradiction the product has to resolve.", art:"Placeholder — Synthesis Wall / Contradiction Map", id:"RSCH-01" },
+    { name:"IA",          desc:"Information architecture as argument structure: what the product says first, what it withholds, and how a user finds the decision they came for.", art:"Placeholder — Object Model / Navigation Schema", id:"IA-02" },
+    { name:"Prototype",   desc:"Working interfaces early, in code or high-fidelity tooling. A prototype is a hypothesis you can put in front of a user and a stakeholder on the same day.", art:"Placeholder — Clickable Prototype Frame", id:"PROT-03" },
+    { name:"Critique",    desc:"Structured, unsentimental review. The work is interrogated against the tension it claims to resolve — before users and engineering have to do it for us.", art:"Placeholder — Crit Notes / Decision Log", id:"CRIT-04" },
+    { name:"System",      desc:"Patterns are extracted into tokens, components, and rules with named owners. The system is the part of the design that survives the redesign.", art:"Placeholder — Token Table / Component Spec", id:"SYS-05" },
+    { name:"Motion",      desc:"Motion as state communication: cuts, snaps, and reveals that tell users what changed and who did it. Never decoration for its own sake.", art:"Placeholder — Motion Spec / State Diagram", id:"MOT-06" },
+    { name:"Handoff",     desc:"Specs engineers actually use: annotated flows, edge cases, and acceptance criteria. Handoff is a conversation with artifacts, not a file dump.", art:"Placeholder — Annotated Handoff Doc", id:"HAND-07" },
+    { name:"Measurement", desc:"Instrumented outcomes: adoption, task success, support load, revenue signal. The edit is only finished when the numbers respond.", art:"Placeholder — Outcome Dashboard", id:"MEAS-08" }
+  ];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tl-step"));
+  var panel = document.getElementById("tl-panel");
+  var elId = document.getElementById("tlp-id");
+  var elName = document.getElementById("tlp-name");
+  var elDesc = document.getElementById("tlp-desc");
+  var elArt = document.getElementById("tlp-art");
+  var elArtId = document.getElementById("tlp-art-id");
+
+  function selectStep(i){
+    tabs.forEach(function(t, j){ t.setAttribute("aria-selected", String(i === j)); });
+    var s = steps[i];
+    elId.textContent = "Step " + String(i+1).padStart(2,"0") + " / 08 — TC 00:0" + (i+1);
+    elName.textContent = s.name;
+    elDesc.textContent = s.desc;
+    elArt.textContent = s.art;
+    elArtId.textContent = s.id;
+    panel.setAttribute("aria-labelledby", "tab-" + i);
+    if (!reduceMotion){
+      panel.classList.remove("recut");
+      void panel.offsetWidth;
+      panel.classList.add("recut");
+    }
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener("click", function(){ selectStep(i); });
+    tab.addEventListener("keydown", function(e){
+      var next = null;
+      if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+      if (e.key === "ArrowLeft")  next = (i - 1 + tabs.length) % tabs.length;
+      if (next !== null){ e.preventDefault(); selectStep(next); tabs[next].focus(); }
+    });
+  });
+
+  /* ---------- ASK THE WORK: lens filtering ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-lens]"));
+  var resetChip = document.getElementById("chip-reset");
+  var dossierWrap = document.getElementById("dossiers");
+  var dossiers = Array.prototype.slice.call(dossierWrap.querySelectorAll(".dossier"));
+  var readout = document.getElementById("readout");
+  var lensValue = document.getElementById("lens-value");
+  var lensCount = document.getElementById("lens-count");
+  var originalOrder = dossiers.slice();
+  var activeLens = "";
+
+  function pad(n){ return String(n).padStart(2, "0"); }
+
+  function applyLens(lens, label){
+    activeLens = lens;
+    chips.forEach(function(c){
+      c.setAttribute("aria-pressed", String(c.dataset.lens === lens && lens !== ""));
+    });
+    var matched = 0;
+    var hits = [], misses = [];
+    originalOrder.forEach(function(d){
+      var tags = (d.dataset.tags || "").split(/\s+/);
+      var hit = !lens || tags.indexOf(lens) !== -1;
+      d.classList.toggle("is-dimmed", !hit && !!lens);
+      if (hit){ matched++; hits.push(d); } else { misses.push(d); }
+    });
+    /* re-edit: matching dossiers cut to the top */
+    hits.concat(misses).forEach(function(d){ dossierWrap.appendChild(d); });
+    if (!reduceMotion){
+      dossierWrap.style.animation = "none";
+      void dossierWrap.offsetWidth;
+      dossierWrap.style.animation = "panelcut 160ms steps(2,end)";
+    }
+    var name = lens ? label.toUpperCase() : "ALL WORK";
+    lensValue.textContent = lens ? label : "All Work";
+    lensCount.textContent = pad(matched) + " / " + pad(originalOrder.length) + " surfaced";
+    readout.innerHTML = "&gt; LENS: <b>" + name + "</b><br>&gt; " + pad(matched) +
+      " CASES SURFACED — " + (lens ? "RE-EDITED, MATCHES FIRST" : "ORIGINAL EDIT") +
+      "<br>&gt; " + (lens ? "RESET LENS TO RESTORE THE FULL CUT" : "SELECT A LENS TO RE-EDIT THE DOSSIERS");
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      var lens = chip.dataset.lens;
+      var label = chip.textContent.trim();
+      if (lens === activeLens){ applyLens("", ""); }
+      else { applyLens(lens, label); }
+    });
+  });
+  resetChip.addEventListener("click", function(){ applyLens("", ""); });
+})();
+</script>
+</body>
+</html>
